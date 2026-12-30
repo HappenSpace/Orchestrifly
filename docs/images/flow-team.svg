@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 688" width="960" height="688" role="img" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"><title>Working in a team: each person takes work from the inbox, runs only their own part and sends the result to the next person</title><defs><marker id="n" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#0b1b4d"/></marker><marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#b42318"/></marker></defs><rect width="960" height="688" rx="10" fill="#ffffff"/>
+<text x="230" y="26" font-size="13" font-weight="600" fill="#59636e" text-anchor="middle">Arrives in their _inbox</text>
+<text x="420" y="26" font-size="13" font-weight="600" fill="#59636e" text-anchor="middle">Their item</text>
+<text x="610" y="26" font-size="13" font-weight="600" fill="#59636e" text-anchor="middle">Runs only their part</text>
+<text x="16" y="26" font-size="13" font-weight="600" fill="#59636e" text-anchor="start">Person</text>
+<text x="16" y="74.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="start">PM, BA</text>
+<rect x="140" y="42" width="180" height="54" rx="7" fill="#e4effd" stroke="#0a6cf0" stroke-width="1.2"/>
+<text x="230.0" y="66.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Own words</text>
+<text x="230.0" y="83.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">or a document</text>
+<rect x="352" y="42" width="136" height="54" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="420.0" y="74.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">CR001</text>
+<rect x="520" y="42" width="180" height="54" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="610.0" y="66.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">Plan</text>
+<text x="610.0" y="83.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">requirement</text>
+<path d="M320 69.0 L351 69.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M488 69.0 L519 69.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M610 96 L610 119 L230 119 L230 135" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<text x="420" y="113" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">sends: the requirement</text>
+<text x="16" y="168.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="start">Designer</text>
+<rect x="140" y="136" width="180" height="54" rx="7" fill="#e4effd" stroke="#0a6cf0" stroke-width="1.2"/>
+<text x="230.0" y="160.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Requirement</text>
+<text x="230.0" y="177.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">when there are screens</text>
+<rect x="352" y="136" width="136" height="54" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="420.0" y="160.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">CR004</text>
+<text x="420.0" y="177.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">from CR001</text>
+<rect x="520" y="136" width="180" height="54" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="610.0" y="160.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">UI design</text>
+<text x="610.0" y="177.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">mock-up</text>
+<path d="M320 163.0 L351 163.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M488 163.0 L519 163.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M610 190 L610 213 L230 213 L230 229" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<text x="420" y="207" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">sends: requirement and mock-up</text>
+<text x="16" y="262.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="start">Team Lead</text>
+<rect x="140" y="230" width="180" height="54" rx="7" fill="#e4effd" stroke="#0a6cf0" stroke-width="1.2"/>
+<text x="230.0" y="254.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Requirement</text>
+<text x="230.0" y="271.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">with the mock-up, if any</text>
+<rect x="352" y="230" width="136" height="54" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="420.0" y="254.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">CR002</text>
+<text x="420.0" y="271.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">from CR001</text>
+<rect x="520" y="230" width="180" height="54" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="610.0" y="254.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">Design</text>
+<text x="610.0" y="271.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">design, plan, tasks</text>
+<path d="M320 257.0 L351 257.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M488 257.0 L519 257.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M610 284 L610 307 L230 307 L230 323" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<text x="420" y="301" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">sends: design and plan</text>
+<text x="16" y="356.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="start">Developer</text>
+<rect x="140" y="324" width="180" height="54" rx="7" fill="#e4effd" stroke="#0a6cf0" stroke-width="1.2"/>
+<text x="230.0" y="356.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Planned work</text>
+<rect x="352" y="324" width="136" height="54" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="420.0" y="348.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">CR007</text>
+<text x="420.0" y="365.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">from CR001</text>
+<rect x="520" y="324" width="180" height="54" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="610.0" y="348.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">Development, Build</text>
+<text x="610.0" y="365.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">code</text>
+<path d="M320 351.0 L351 351.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M488 351.0 L519 351.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M610 378 L610 401 L230 401 L230 417" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<text x="420" y="395" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">sends: what was made, what to test</text>
+<text x="16" y="450.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="start">Team Lead</text>
+<rect x="140" y="418" width="180" height="54" rx="7" fill="#e4effd" stroke="#0a6cf0" stroke-width="1.2"/>
+<text x="230.0" y="450.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Developed work</text>
+<rect x="352" y="418" width="136" height="54" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="420.0" y="442.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">CR002</text>
+<text x="420.0" y="459.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">the same as before</text>
+<rect x="520" y="418" width="180" height="54" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="610.0" y="442.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">Review</text>
+<text x="610.0" y="459.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">code, security</text>
+<path d="M320 445.0 L351 445.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M488 445.0 L519 445.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M610 472 L610 495 L230 495 L230 511" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<text x="420" y="489" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">sends: reviewed work</text>
+<text x="16" y="544.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="start">Tester</text>
+<rect x="140" y="512" width="180" height="54" rx="7" fill="#e4effd" stroke="#0a6cf0" stroke-width="1.2"/>
+<text x="230.0" y="536.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Requirement first,</text>
+<text x="230.0" y="553.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">reviewed work later</text>
+<rect x="352" y="512" width="136" height="54" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="420.0" y="536.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">CR003</text>
+<text x="420.0" y="553.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">from CR001</text>
+<rect x="520" y="512" width="180" height="54" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="610.0" y="536.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">Test</text>
+<text x="610.0" y="553.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">cases, then results</text>
+<path d="M320 539.0 L351 539.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M488 539.0 L519 539.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M610 566 L610 589 L230 589 L230 605" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<text x="420" y="583" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">sends: test results</text>
+<text x="16" y="638.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="start">Release</text>
+<rect x="140" y="606" width="180" height="54" rx="7" fill="#e4effd" stroke="#0a6cf0" stroke-width="1.2"/>
+<text x="230.0" y="638.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Tested work</text>
+<rect x="352" y="606" width="136" height="54" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="420.0" y="630.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">CR005</text>
+<text x="420.0" y="647.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">from CR001</text>
+<rect x="520" y="606" width="180" height="54" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="610.0" y="630.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">Deploy</text>
+<text x="610.0" y="647.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">release notes</text>
+<path d="M320 633.0 L351 633.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M488 633.0 L519 633.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<path d="M230 119 L112 119 L112 539.0 L139 539.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<text x="104" y="486" font-size="12" font-weight="400" fill="#59636e" text-anchor="end">the tester can</text>
+<text x="104" y="501" font-size="12" font-weight="400" fill="#59636e" text-anchor="end">start early</text>
+<path d="M700 445.0 L736 445.0 L736 359.0 L702 359.0" fill="none" stroke="#b42318" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#r)"/>
+<path d="M700 539.0 L762 539.0 L762 343.0 L702 343.0" fill="none" stroke="#b42318" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#r)"/>
+<text x="774" y="441.0" font-size="13" font-weight="400" fill="#b42318" text-anchor="start">Problems go back</text>
+<text x="774" y="458.0" font-size="13" font-weight="400" fill="#b42318" text-anchor="start">to the developer</text>
+<path d="M700 633.0 L735 633.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="736" y="614" width="90" height="38" rx="7" fill="#0b1b4d" stroke="#0b1b4d" stroke-width="1"/>
+<text x="781.0" y="638.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Done</text>
+</svg>

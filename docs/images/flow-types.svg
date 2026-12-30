@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 612" width="960" height="612" role="img" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"><title>How work flows: talk it through first or bring your own request; what needs building waits in the _inbox; then it is built. Some types only give an answer or a check.</title><defs><marker id="n" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#0b1b4d"/></marker><marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#b42318"/></marker></defs><rect width="960" height="612" rx="10" fill="#ffffff"/>
+<text x="16" y="28" font-size="15" font-weight="600" fill="#0b1b4d" text-anchor="start">1. Think first, or bring your own request</text>
+<text x="944" y="28" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="end">You can start with any of these</text>
+<rect x="16" y="44" width="220" height="48" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="126.0" y="65.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Discussion</text>
+<text x="126.0" y="82.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">an idea</text>
+<path d="M126.0 92 L126.0 109" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="16" y="110" width="220" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="126.0" y="134.0" font-size="14" font-weight="500" fill="#1f2328" text-anchor="middle">Talk it through</text>
+<path d="M126.0 148 L126.0 185" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<text x="135.0" y="171" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">new requests</text>
+<rect x="252" y="44" width="220" height="48" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="362.0" y="65.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">UI design</text>
+<text x="362.0" y="82.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">screens only</text>
+<path d="M362.0 92 L362.0 109" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="252" y="110" width="220" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="362.0" y="134.0" font-size="14" font-weight="500" fill="#1f2328" text-anchor="middle">Mock-up</text>
+<path d="M362.0 148 L362.0 185" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<text x="371.0" y="171" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">the CR to build it</text>
+<rect x="488" y="44" width="220" height="48" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="598.0" y="65.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Security</text>
+<text x="598.0" y="82.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">check the code</text>
+<path d="M598.0 92 L598.0 109" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="488" y="110" width="220" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="598.0" y="134.0" font-size="14" font-weight="500" fill="#1f2328" text-anchor="middle">Report</text>
+<path d="M598.0 148 L598.0 185" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<text x="607.0" y="171" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">requests to fix</text>
+<rect x="724" y="44" width="220" height="104" rx="7" fill="#e4effd" stroke="#0a6cf0" stroke-width="1.2"/>
+<text x="834.0" y="85.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Your own request</text>
+<text x="834.0" y="102.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">your words, a file,</text>
+<text x="834.0" y="117.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">Azure DevOps or Jira</text>
+<path d="M834.0 148 L834.0 185" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="16" y="186" width="928" height="50" rx="7" fill="#e4effd" stroke="#0a6cf0" stroke-width="1.2"/>
+<text x="480.0" y="208.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">_inbox</text>
+<text x="480.0" y="225.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">work that waits to be built</text>
+<text x="52" y="276" font-size="15" font-weight="600" fill="#0b1b4d" text-anchor="start">2. Build it</text>
+<text x="944" y="276" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="end">Each type runs its own stages</text>
+<path d="M28 236 L28 436.0" fill="none" stroke="#0b1b4d" stroke-width="1.4"/>
+<path d="M28 316.0 L51 316.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="52" y="292" width="150" height="48" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="127.0" y="313.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">CR</text>
+<text x="127.0" y="330.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">a change</text>
+<path d="M202 316.0 L221 316.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="222" y="297" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="269.5" y="321.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Plan</text>
+<path d="M317.0 316.0 L325.5 316.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="326.5" y="297" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="374.0" y="321.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Design</text>
+<path d="M421.5 316.0 L430.0 316.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="431.0" y="297" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="478.5" y="321.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Development</text>
+<path d="M526.0 316.0 L534.5 316.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="535.5" y="297" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="583.0" y="321.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Build</text>
+<path d="M630.5 316.0 L639.0 316.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="640.0" y="297" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="687.5" y="321.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Review</text>
+<path d="M735.0 316.0 L743.5 316.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="744.5" y="297" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="792.0" y="321.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Test</text>
+<path d="M839.5 316.0 L848.0 316.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="849.0" y="297" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="896.5" y="321.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Deploy</text>
+<path d="M28 376.0 L51 376.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="52" y="352" width="150" height="48" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="127.0" y="373.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Bug, Defect</text>
+<text x="127.0" y="390.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">something is wrong</text>
+<path d="M202 376.0 L221 376.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="222" y="357" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="269.5" y="381.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Problem</text>
+<path d="M317.0 376.0 L325.5 376.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="326.5" y="357" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="374.0" y="381.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Design, if big</text>
+<path d="M421.5 376.0 L430.0 376.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="431.0" y="357" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="478.5" y="381.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Development</text>
+<path d="M526.0 376.0 L534.5 376.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="535.5" y="357" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="583.0" y="381.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Build</text>
+<path d="M630.5 376.0 L639.0 376.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="640.0" y="357" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="687.5" y="381.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Review</text>
+<path d="M735.0 376.0 L743.5 376.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="744.5" y="357" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="792.0" y="381.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Test</text>
+<path d="M839.5 376.0 L848.0 376.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="849.0" y="357" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="896.5" y="381.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Deploy</text>
+<path d="M28 436.0 L51 436.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="52" y="412" width="150" height="48" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="127.0" y="433.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Ad-Hoc</text>
+<text x="127.0" y="450.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">not sure what it is</text>
+<path d="M202 436.0 L221 436.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="222" y="417" width="95.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="269.5" y="441.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Finding</text>
+<path d="M317.0 436.0 L325.5 436.0" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="326.5" y="417" width="304.0" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="478.5" y="441.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Done, or goes on like a CR</text>
+<path d="M16 490H944" stroke="#c5ced9" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="16" y="522" font-size="15" font-weight="600" fill="#0b1b4d" text-anchor="start">3. Only an answer or a check</text>
+<text x="944" y="522" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="end">These end with a result; nothing is built</text>
+<rect x="16.0" y="540" width="150" height="48" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="91.0" y="561.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Query</text>
+<text x="91.0" y="578.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">a question</text>
+<path d="M166.0 564 L186.0 564" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="187.0" y="545" width="127.60000000000002" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="250.8" y="569.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Answer</text>
+<rect x="330.6" y="540" width="150" height="48" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="405.6" y="561.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">PR review</text>
+<text x="405.6" y="578.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">a pull request</text>
+<path d="M480.6 564 L500.6 564" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="501.6" y="545" width="127.60000000000002" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="565.4000000000001" y="569.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Findings</text>
+<rect x="645.2" y="540" width="150" height="48" rx="7" fill="#ffffff" stroke="#0b1b4d" stroke-width="1.6"/>
+<text x="720.2" y="561.0" font-size="14" font-weight="600" fill="#0b1b4d" text-anchor="middle">Test</text>
+<text x="720.2" y="578.0" font-size="12" font-weight="400" fill="#59636e" text-anchor="middle">tests left for later</text>
+<path d="M795.2 564 L815.2 564" fill="none" stroke="#0b1b4d" stroke-width="1.4" marker-end="url(#n)"/>
+<rect x="816.2" y="545" width="127.60000000000002" height="38" rx="7" fill="#f5f7fa" stroke="#c5ced9" stroke-width="1"/>
+<text x="880.0" y="569.0" font-size="13" font-weight="500" fill="#1f2328" text-anchor="middle">Test results</text>
+</svg>

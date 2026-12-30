@@ -1,0 +1,19 @@
+---
+name: discuss
+user-invocable: false
+description: >-
+  The Discussion lane: how the plugin talks an idea through with the user before anything is built, keeps DISCUSSION.md, and turns the decisions into one CR or an ordered list of requests in the inbox. Load it when the user starts a Discussion item, or says yes to the front door's offer to talk it through.
+---
+
+# Discussion lane (talk it through, then turn it into items)
+
+No code is touched, and there is no workspace, branch, developer, gate or QA. You (the main chat) do the talking and the writing; helper agents cannot talk to the user.
+
+1. **Start.** Only after the user's yes. If the profile has no Discussion type line, add it first through the approved profile update, create `_inbox/Discussion` and `_items/Discussion`, add DIS to `_counters.json` with 0, and run `seal.js write`. The item is `_items/Discussion/DISnnn-<short title>/` with `STATUS.md` (`Lane: Discuss`). Save the user's words as `source/request.md` (a copy, never retyped). Read the item brief and the related earlier items (see `item-memory`), and the project's rules, skills and technology decisions. Show the related items as at any item start.
+2. **Talk.** Ask one question at a time, in plain words: the goal, who benefits, what exists today, limits, options. Give the options with their trade-offs and a recommendation. Assume nothing; every decision is the user's. Ask before you read more than a few code files, and say how many. Every question has a way back (pause or stop).
+3. **Record.** After each decision update `DISCUSSION.md` in the item folder: Context, Questions and answers, Options considered, Decisions (with date), Open questions. Write only what the user said or decided. If the project has no code and no `TECH_DECISIONS.md`, list "Technology decisions" under Open questions; after the items are created, say once that the technology questions come before the first technical specification.
+4. **Propose items.** When the user says that is enough (or you ask "Shall I propose items now?"), add the section `## Proposed items`: one row per item with the columns `# | Type | Title | Scope | Order | Depends on`. The type is one of the project's mapped types (CR, Bug, Defect, Query, Ad-Hoc) or `Decision only`. A design-only item is a CR whose title starts with "UI - "; the type Design is not used. Give the development CR a "Depends on" the UI CR. The title says only what the item delivers. Run `node "<workspace-guide folder>/discussion-items.js" check "<item folder>/DISCUSSION.md"` and fix what it names.
+5. **Approve.** Show `DISCUSSION.md` in the popup viewer (see "Showing a stage file in the popup" in the work-item command). The answer: **Create the items (Recommended) / Create only some (the user types the numbers) / Request changes / Pause / Stop**. Record it in `STATUS.md` and `DECISIONS.md`.
+6. **Create.** After the yes run `discussion-items.js create "<item folder>/DISCUSSION.md" "<work-items folder>" --only <numbers>`. It writes each approved row as an inbox request `_inbox/<Type>/<title>/request.md` (it copies the row and the decisions, and never overwrites) and adds a section `## Created items` to the file. Then close as in `handoff-format` ("When an item ends or items are created") with the list the script returned: for each created request its number, type, title, one-line scope, what it depends on and the full path of its request file, and the full path of `DISCUSSION.md`. Show this list in the popup (the same steps as "Showing a stage file in the popup", box text: "**These items were created.** Choose "Yes" to go on. Nothing is started."), and only then offer: **Start item 1 now? Yes / Not now**. Set the discussion `done`.
+7. **Pause and resume** work as for any item. A long discussion is a good moment to start a new chat (see the fresh-chat advice).
+8. The proposed items are drafts for the user to review. Each one still goes through its own lane.

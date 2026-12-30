@@ -1,0 +1,21 @@
+{
+  "name": "orchestrifly",
+  "displayName": "Orchestrifly",
+  "description": "An SDLC agent team for Claude Code: Business Analyst, Team Lead, Developer, Code Reviewer, Build/test gate, QA and Release/DevOps, driven by work items. AI can make mistakes, so please review the results (beta, use at your own risk).",
+  "version": "1.0.0-beta.1",
+  "author": {
+    "name": "HappenSpace"
+  },
+  "icon": "./.claude-plugin/icon.jpg",
+  "license": "MIT",
+  "keywords": [
+    "sdlc",
+    "agents",
+    "workflow",
+    "code-review",
+    "qa",
+    "azure-devops"
+  ],
+  "repository": "https://github.com/HappenSpace/Orchestrifly",
+  "homepage": "https://github.com/HappenSpace/Orchestrifly"
+}

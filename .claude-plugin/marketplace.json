@@ -1,0 +1,12 @@
+{
+  "name": "happenspace",
+  "description": "Plugins by HappenSpace",
+  "owner": { "name": "HappenSpace" },
+  "plugins": [
+    {
+      "name": "orchestrifly",
+      "source": "./",
+      "description": "An SDLC agent team for Claude Code: Business Analyst, Team Lead, Developer, Code Reviewer, Build/test gate, QA and Release/DevOps, driven by work items. AI can make mistakes, so please review the results (beta, use at your own risk)."
+    }
+  ]
+}
